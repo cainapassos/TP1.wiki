@@ -23,5 +23,8 @@ Os capítulos 4 e 5 apresentam diversos resultados e vantagens da utilização d
  - Jellyfish pode suportar 27% mais servidores em capacidade total do que o fat-tree (mesmo equipamento de comutação) em uma escala de < 900 servidores. A tendência é que esta vantagem melhore com a escala.
  - Jellyfish é altamente resistente a falhas.
 
-## O Foco principal do TP1 está na reprodução da Figura 9 e na tabela 1.
- 
+### O Foco principal do TP1 está na reprodução da Figura 9 e da tabela 1.
+***
+### Figura 9
+
+Na Figura 9 é apresentada a quantidade de caminhos distintos em relação ao número de links disponíveis. Para a realização dos testes foram utilizados três protocolos de encaminhamento ECMP (**E**qual **C**ost **M**ulti**P**ath) com 8 e 64 vias e o KSP (**K**-**S**hortest **P**aths). O ECMP de 64 vias não possui um desempenho superior ao de 8 vias, já o KSP consegue um maior número de caminhos distintos em comparação ao ECMP, isso se dá pelo fato de que o KSP pode utilizar caminhos mais longos, com um algoritmo sem loops onde o **K** é definido como 8 (**K=8**). A Figura 9 é apresentada abaixo.
