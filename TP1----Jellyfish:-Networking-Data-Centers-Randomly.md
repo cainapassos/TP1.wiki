@@ -30,3 +30,10 @@ Os capítulos 4 e 5 apresentam diversos resultados e vantagens da utilização d
 Na Figura 9 é apresentada a quantidade de caminhos distintos em relação ao número de links disponíveis. Para a realização dos testes foram utilizados três protocolos de encaminhamento ECMP (**E**qual **C**ost **M**ulti**P**ath) com 8 e 64 vias e o KSP (**K**-**S**hortest **P**aths). O ECMP de 64 vias não possui um desempenho superior ao de 8 vias, já o KSP consegue um maior número de caminhos distintos em comparação ao ECMP, isso se dá pelo fato de que o KSP pode utilizar caminhos mais longos, com um algoritmo sem loops onde o **K** é definido como 8 (**K=8**). A Figura 9 é apresentada abaixo.
 
 ![](https://github.com/cainapassos/TP1/blob/master/figura9_artigo.png)
+***
+### Tabela 1
+A Tabela 1 apresenta um comparativo através de simulações entre as topologias Fat-tree e Jellyfish. Os protocolos de transporte utilizados para as simulações foram o TCP e o MPTCP, para o roteamento os protocolos ECMP e o KSP e o número de fluxos enrte os hosts foi definido como 1 ou 8. (PRECISO ESCREVER SOBRE OS RESULTADOS)
+
+![](https://github.com/cainapassos/TP1/blob/master/tabela1_artigo.png)
+***
+## Reprodução dos Resultados
