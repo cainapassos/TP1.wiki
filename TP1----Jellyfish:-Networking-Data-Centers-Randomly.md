@@ -7,7 +7,7 @@ O artigo Jellyfish propõe resolver um problema crucial que é a expansão incre
 
 Sendo assim, o artigo define uma rede completamente aleatória com dois objetivos. Primeiro, a **alta largura de banda** ajuda os servidores a evitar gargalos enquanto transmitem grandes volumes de dados pela rede e dá aos operadores em cloud a agilidade de colocar máquinas virtuais em qualquer host físico sem se preocupar com restrições de largura de banda entre hosts.
 
-Segundo, a rede precisa ser incrementalmente expansível. Provedores de serviços em cloud expandem e modificam continuamente suas redes para atender à crescente demanda e reduzir custos. No entanto, as interconexões de rede de alta capacidade existentes possuem estrutura relativamente rígida que interfere na modificação incremental. 
+Segundo, a rede precisa ser **incrementalmente expansível**. Provedores de serviços em cloud expandem e modificam continuamente suas redes para atender à crescente demanda e reduzir custos. No entanto, as interconexões de rede de alta capacidade existentes possuem estrutura relativamente rígida que interfere na modificação incremental. 
 
 No estado da arte atual, propostas como fat-tree, hypercube, butterfly entre outras só podem ser construídas a partir de um menu limitado de tamanhos fixos e são difíceis de expandir, por exemplo, adicionando um rack de cada vez. Existem algumas soluções alternativas: uma delas é substituir alguns switches por outros de maior número de portas ou sobrecarregá-los, mas isso pode tornar a largura de banda da rede restrita ou desigual entre os servidores. Pode-se deixar as portas livres para futuras conexões de rede, mas isso desperdiça investimentos enquanto eles ficam ociosos. 
 
