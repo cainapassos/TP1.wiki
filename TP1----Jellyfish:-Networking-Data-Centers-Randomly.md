@@ -16,4 +16,6 @@ Jellyfish simplesmente desiste da estrutura e constrói uma rede aleatória entr
 ***
 ## Métodos e Resultados
 
-
+Os capítulos 4 e 5 apresentam diversos resultados e vantagens da utilização do Jellyfish, destacando-se:
+ - Jellyfish1
+ - Jellyfish2
