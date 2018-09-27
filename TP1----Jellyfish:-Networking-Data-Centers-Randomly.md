@@ -12,3 +12,6 @@ Segundo, a rede precisa ser **incrementalmente expansível**. Provedores de serv
 No estado da arte atual, propostas como fat-tree, hypercube, butterfly entre outras só podem ser construídas a partir de um menu limitado de tamanhos fixos e são difíceis de expandir, por exemplo, adicionando um rack de cada vez. Existem algumas soluções alternativas: uma delas é substituir alguns switches por outros de maior número de portas ou sobrecarregá-los, mas isso pode tornar a largura de banda da rede restrita ou desigual entre os servidores. Pode-se deixar as portas livres para futuras conexões de rede, mas isso desperdiça investimentos enquanto eles ficam ociosos. 
 
 Jellyfish simplesmente desiste da estrutura e constrói uma rede aleatória entre os roteadores da rede. Consequentemente gera mais flexibilidade do que as propostas anteriores: bastam alguns swaps de links aleatórios para incorporar componentes adicionais, criando uma nova rede aleatória. Jellyfish pode suportar naturalmente várias contagens de portas e dimensionar para tamanhos arbitrários em vez de limitar a rede. Jellyfish reduz substancialmente o custo da expansão incremental sobre uma heurística de expansão anterior para redes do tipo fat-tree (Clos). Intuitivamente, Jellyfish torna a capacidade da rede menos como um sólido estruturado e mais como um fluido.
+
+***
+## Resultados
