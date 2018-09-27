@@ -23,3 +23,5 @@ Os capítulos 4 e 5 apresentam diversos resultados e vantagens da utilização d
  - Jellyfish pode suportar 27% mais servidores em capacidade total do que o fat-tree (mesmo equipamento de comutação) em uma escala de < 900 servidores. A tendência é que esta vantagem melhore com a escala.
  - Jellyfish é altamente resistente a falhas.
 
+## O Foco principal do TP1 está na reprodução da Figura 9 e na tabela 1.
+ 
