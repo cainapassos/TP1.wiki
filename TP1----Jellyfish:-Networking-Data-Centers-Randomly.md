@@ -17,5 +17,9 @@ Jellyfish simplesmente desiste da estrutura e constrói uma rede aleatória entr
 ## Métodos e Resultados
 
 Os capítulos 4 e 5 apresentam diversos resultados e vantagens da utilização do Jellyfish, destacando-se:
- - Jellyfish1
- - Jellyfish2
+ - Jellyfish fornece expansão incremental quantitativamente mais fácil do que o trabalho anterior em expansão incremental em redes Clos (LEGUP), crescendo incrementalmente a apenas 40% da despesa do (LEGUP).
+ - Jellyfish suporta 25% mais servidores que um fat-tree usando o mesmo equipamento de comutação e fornecendo pelo menos a mesma largura de banda. Essa vantagem aumenta com o tamanho da rede e o número de portas do switch.
+ - Apesar da falta de estrutura regular, simulações mostram que a largura de banda do Jellyfish pode ser efetivamente utilizados por meio de tecnologias de encaminhamento existentes que fornecem diversidade de alta trajetória.
+ - Jellyfish pode suportar 27% mais servidores em capacidade total do que o fat-tree (mesmo equipamento de comutação) em uma escala de < 900 servidores. A tendência é que esta vantagem melhore com a escala.
+ - Jellyfish é altamente resistente a falhas.
+
