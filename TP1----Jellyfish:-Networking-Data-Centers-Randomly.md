@@ -32,8 +32,7 @@ Na Figura 9 é apresentada a quantidade de caminhos distintos em relação ao n�
 ![](https://github.com/cainapassos/TP1/blob/master/figura9_artigo.png)
 ***
 ### Tabela 1
-A Tabela 1 apresenta um comparativo através de simulações entre as topologias Fat-tree e Jellyfish. Os protocolos de transporte utilizados para as simulações foram o TCP e o MPTCP, para o roteamento os protocolos ECMP e o KSP e o número de fluxos enrte os hosts foi definido como 1 ou 8. (PRECISO ESCREVER SOBRE OS RESULTADOS)
-
+A Tabela 1 apresenta um comparativo através de simulações entre as topologias Fat-tree e Jellyfish. Os protocolos de transporte utilizados para as simulações foram o TCP e o MPTCP, para o roteamento os protocolos ECMP e o KSP e o número de fluxos enrte os hosts foi definido como 1 ou 8. Os resultados mostram a taxa de transferência média normalizada por servidor como uma porcentagem da taxa de NIC dos servidores em 5 execuções. O Fat-tree não foi simulado com KSP porque o ECMP é estritamente melhor e mais fácil de implementar na prática.
 ![](https://github.com/cainapassos/TP1/blob/master/tabela1_artigo.png)
 ***
 ## Reprodução dos Resultados
