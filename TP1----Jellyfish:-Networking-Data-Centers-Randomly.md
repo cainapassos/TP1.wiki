@@ -50,10 +50,12 @@ A Tabela 1 apresenta um comparativo através de simulações entre as topologias
 
 Para a realização das simulações a máquina virtual foi criada com 2 núcleos do processador e 4GB de memória RAM.  
 
-#### Instalação (*)
-
-* Item A
-* Item B
-* Item C
+#### Instalação
+Com o Python versão 2.7.12 ou superior instalado faça:
+* pip2 install matplotlib
+* pip2 install networkx
+* git clone git://github.com/mininet/mininet
+* mininet/util/install.sh -a
+* 
 
 
