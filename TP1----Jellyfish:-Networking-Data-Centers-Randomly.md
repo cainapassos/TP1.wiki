@@ -36,3 +36,14 @@ A Tabela 1 apresenta um comparativo através de simulações entre as topologias
 ![](https://github.com/cainapassos/TP1/blob/master/tabela1_artigo.png)
 ***
 ## Reprodução dos Resultados
+***
+###Pré Requisitos
+|Requisito          |    Versão            | Download                               |
+|-------------------| ---------------------|----------------------------------------|
+|VirtualBox         | versão 5.2.18        |[Links](https://www.virtualbox.org/)    |
+|Ubuntu Server LTS  | versão 16.04.5.      |[Links](https://www.ubuntu.com/)        | 
+|MPTCP              | versão 4.14.70MPTCP+ |[Links](https://www.multipath-tcp.org/) |
+|Mininet            | versão 2.2.2.        |[Links](http://mininet.org/)            | 
+|Python             | versão 2.7.12.       |[Links](https://www.python.org/)        |
+|Iperf/Iperf3       | versão 2.0.5/3.0.11  |[Links](https://iperf.fr/)              |
+
