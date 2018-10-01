@@ -74,3 +74,7 @@ Os resultados da topologia Fat-tree estarão disponíveis em:
 ## Figura 9 
 
 ![](https://github.com/cainapassos/TP1/blob/master/Figura9.png)
+
+## Tabela 1
+
+![](https://github.com/cainapassos/TP1/blob/master/tb1.png)
