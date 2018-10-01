@@ -63,11 +63,17 @@ O script principal.sh plotará a Figura 9(Figura9.svg), a figura da topologia(To
  
 `$ sudo sh principal.sh`
 
-Após o término da execução do script, todas as médias da topologia Jellyfish estarão salvas no arquivo Relatorio_coletadas.csv.
+Todas as médias da topologia Jellyfish estarão salvas no arquivo Relatorio_coletadas.csv.
+
 `$ cat Relatorio_coletadas.csv`
 
 Os resultados da topologia Fat-tree estarão disponíveis em:
+
 `$TP1/lib/res`
+
+## Figura 9 
+
+
 
 
  
