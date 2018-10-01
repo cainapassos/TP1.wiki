@@ -56,6 +56,20 @@ Com o Python versão 2.7.12 ou superior instalado faça:
 * pip2 install networkx
 * git clone git://github.com/mininet/mininet
 * mininet/util/install.sh -a
-* 
+* git clone https://github.com/cainapassos/TP1.git
+* cd TP1/pox/ext
+
+O script principal.sh plotará a Figura 9(Figura9.svg), a figura da topologia(Topologia.svg) Jellyfish e criará as topologias Jellyfish e Fat-tree com seus respectivos resultados. Após o termino da execução do script a média de todas as execuções será apresentada, formando a tabela1 do artigo.
+ 
+`$ sudo sh principal.sh`
+
+Após o término da execução do script, todas as médias da topologia Jellyfish estarão salvas no arquivo Relatorio_coletadas.csv.
+`$ cat Relatorio_coletadas.csv`
+
+Os resultados da topologia Fat-tree estarão disponíveis em:
+`$TP1/lib/res`
+
+
+ 
 
 
