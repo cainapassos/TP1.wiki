@@ -37,7 +37,8 @@ A Tabela 1 apresenta um comparativo através de simulações entre as topologias
 ***
 ## Reprodução dos Resultados
 ***
-###Pré Requisitos
+### Pré Requisitos
+
 |Requisito          |    Versão            | Download                               |
 |-------------------| ---------------------|----------------------------------------|
 |VirtualBox         | versão 5.2.18        |[Links](https://www.virtualbox.org/)    |
@@ -47,3 +48,4 @@ A Tabela 1 apresenta um comparativo através de simulações entre as topologias
 |Python             | versão 2.7.12.       |[Links](https://www.python.org/)        |
 |Iperf/Iperf3       | versão 2.0.5/3.0.11  |[Links](https://iperf.fr/)              |
 
+Para a realização das simulações a máquina virtual contou com 2 núcleos do processador e 4GB de memória RAM.  
